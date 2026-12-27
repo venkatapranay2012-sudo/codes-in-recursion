@@ -1,6 +1,4 @@
-# Daily Puzzles
-
-A collection of logic, engineering, and mathematical challenges for daily revision and technical interview preparation.
+# recurssion Problems
 
 | NAME | CODE |
 | :--- | :--- |
