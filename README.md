@@ -1,3 +1,8 @@
+# Daily Puzzles
+
+A collection of logic, engineering, and mathematical challenges for daily revision and technical interview preparation.
+
+| ID | CODE |
 | :--- | :--- |
 | 1 |
 #include<bits/stdc++.h>
@@ -30,6 +35,7 @@ int main()
     return 0;
 }|
 -------------------------------------------------------------------------------------------------------------------------------------------
+| 2 |
 // reverse a string 
 #include<bits/stdc++.h>
 using namespace std;
@@ -61,7 +67,9 @@ int main()
     }
     return 0;
 }
+|
 ------------------------------------------------------------------------------------------------------------------------------------------
+| 3 |
 // combinations of words
 #include<bits/stdc++.h>
 using namespace std;
@@ -94,4 +102,4 @@ int main()
     combi(s,0);
     }
     return 0;
-}
+} |
