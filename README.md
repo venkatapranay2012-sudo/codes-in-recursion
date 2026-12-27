@@ -61,3 +61,37 @@ int main()
     }
     return 0;
 }
+------------------------------------------------------------------------------------------------------------------------------------------
+<!--  -->
+#include<bits/stdc++.h>
+using namespace std;
+
+void combi(string s,int n)
+{
+    if(n==s.size())
+    {
+        cout <<s<<endl;
+        return ;
+    }
+    for(int i=n;i<s.size();i++)
+    {
+        swap(s[i],s[n]);
+        combi(s,n+1);
+        swap(s[n],s[i]);
+    }
+}
+
+int main()
+{
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int t=1;
+    // cin >>t;
+    while(t--)
+    {
+    string s;
+    cin >>s;
+    combi(s,0);
+    }
+    return 0;
+}
